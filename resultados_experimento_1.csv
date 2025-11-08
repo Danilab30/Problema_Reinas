@@ -1,0 +1,11 @@
+n,algoritmo,tiempo_ejecucion_s,memoria_peak_bytes,encontro_solucion,minimo_local,estados_explorados,iteraciones,heuristica_final
+4,Backtracking,0.00011670000094454736,888,True,,9.0,,
+4,Hill Climbing,0.00020530000620055944,1170,True,False,,3.0,0.0
+8,Backtracking,0.0023206999903777614,1304,True,,114.0,,
+8,Hill Climbing,0.002342300009331666,1343,False,True,,3.0,1.0
+12,Backtracking,0.006797299996833317,2512,True,,262.0,,
+12,Hill Climbing,0.015694999994593672,1575,False,True,,3.0,4.0
+16,Backtracking,0.3272751999902539,3320,True,,10053.0,,
+16,Hill Climbing,0.0704282999940915,2143,False,True,,5.0,3.0
+20,Backtracking,8.031049899989739,5136,True,,199636.0,,
+20,Hill Climbing,0.2592415999970399,2543,False,True,,7.0,4.0

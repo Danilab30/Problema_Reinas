@@ -1,0 +1,21 @@
+ejecucion,n,algoritmo,tiempo_ejecucion_s,encontro_solucion,minimo_local,iteraciones,iteraciones_totales,restarts,heuristica_final
+1,12,Hill Climbing,0.007092100000591017,False,True,5.0,,,2
+1,12,Hill Climbing (Restart),0.14226230001077056,True,False,,117.0,23.0,0
+2,12,Hill Climbing,0.005195600009756163,False,True,4.0,,,3
+2,12,Hill Climbing (Restart),0.0450427000032505,True,False,,39.0,6.0,0
+3,12,Hill Climbing,0.005315400005201809,False,True,4.0,,,2
+3,12,Hill Climbing (Restart),0.09580189999542199,True,False,,78.0,17.0,0
+4,12,Hill Climbing,0.006463900004746392,False,True,5.0,,,1
+4,12,Hill Climbing (Restart),0.052370200006407686,True,False,,43.0,8.0,0
+5,12,Hill Climbing,0.005572800000663847,False,True,4.0,,,3
+5,12,Hill Climbing (Restart),0.024840900005074218,True,False,,22.0,3.0,0
+1,16,Hill Climbing,0.029471699992427602,False,True,8.0,,,2
+1,16,Hill Climbing (Restart),0.29359040000417735,True,False,,80.0,12.0,0
+2,16,Hill Climbing,0.017477000001235865,False,True,4.0,,,2
+2,16,Hill Climbing (Restart),0.9746100999909686,True,False,,264.0,39.0,0
+3,16,Hill Climbing,0.022109000012278557,False,True,6.0,,,3
+3,16,Hill Climbing (Restart),0.4927635000058217,True,False,,140.0,19.0,0
+4,16,Hill Climbing,0.026242499996442348,False,True,7.0,,,2
+4,16,Hill Climbing (Restart),0.4876802999933716,True,False,,137.0,18.0,0
+5,16,Hill Climbing,0.019325699991895817,False,True,5.0,,,3
+5,16,Hill Climbing (Restart),1.2773914999997942,True,False,,349.0,51.0,0
